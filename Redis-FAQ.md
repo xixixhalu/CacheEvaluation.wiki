@@ -1,3 +1,4 @@
+redis-3.0.7
 ## Frequently Used Commands
 ```bash
 # Start the server with specified config file
