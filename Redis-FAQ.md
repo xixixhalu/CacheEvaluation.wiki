@@ -17,7 +17,7 @@ make
 make install
 ```
 ```bash 
-# hiredis
+# hiredis-master
 # link at Resource
 make
 make install
