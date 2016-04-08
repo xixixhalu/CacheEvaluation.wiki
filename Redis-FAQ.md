@@ -33,6 +33,10 @@ make install
 # see the resource for the details
 ldconfig /usr/lib/
 ```
+## Monitoring
+[Redis-audit](https://github.com/snmaynard/redis-audit)
+
+[Redis-Sampler](https://github.com/antirez/redis-sampler)
 
 ## Resource
 [hiredis](https://github.com/redis/hiredis) This is the official C client. Support for the whole command set, pipelining, event driven programming. 
