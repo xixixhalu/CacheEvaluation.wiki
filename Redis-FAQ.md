@@ -38,6 +38,8 @@ ldconfig /usr/lib/
 
 [Redis-Sampler](https://github.com/antirez/redis-sampler)
 
+```bundle install``` will take care of everything!
+
 ## Resource
 [hiredis](https://github.com/redis/hiredis) This is the official C client. Support for the whole command set, pipelining, event driven programming. 
 
