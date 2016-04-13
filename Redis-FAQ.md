@@ -33,12 +33,16 @@ make install
 # see the resource for the details
 ldconfig /usr/lib/
 ```
-
 ```bash
 # Transparent huge pages must be disabled from your kernel. Use 
 echo never > /sys/kernel/mm/transparent_hugepage/enabled 
 # to disable them, and restart your Redis process.
 ```
+```bash
+# WARNING overcommit_memory is set to 0! Background save may fail under low memory condition. 
+sysctl vm.overcommit_memory=1
+```
+
 ## Monitoring
 [Redis-audit](https://github.com/snmaynard/redis-audit)
 
