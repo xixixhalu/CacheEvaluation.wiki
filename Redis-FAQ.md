@@ -33,6 +33,11 @@ make install
 # see the resource for the details
 ldconfig /usr/lib/
 ```
+
+```bash
+# Transparent huge pages must be disabled from your kernel. Use 
+echo never > /sys/kernel/mm/transparent_hugepage/enabled to disable them, and restart your Redis process.
+```
 ## Monitoring
 [Redis-audit](https://github.com/snmaynard/redis-audit)
 
