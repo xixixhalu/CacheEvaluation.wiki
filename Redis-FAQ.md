@@ -43,6 +43,12 @@ echo never > /sys/kernel/mm/transparent_hugepage/enabled
 sysctl vm.overcommit_memory=1
 ```
 
+```bash
+# Create cluster with 1 replica per master
+./redis-trib.rb create --replicas 1 127.0.0.1:7000 127.0.0.1:7001 \
+127.0.0.1:7002 127.0.0.1:7003 127.0.0.1:7004 127.0.0.1:7005
+```
+
 ## Monitoring
 [Redis-audit](https://github.com/snmaynard/redis-audit)
 
