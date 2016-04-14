@@ -59,6 +59,8 @@ sysctl vm.overcommit_memory=1
 ## Resource
 [hiredis](https://github.com/redis/hiredis) This is the official C client. Support for the whole command set, pipelining, event driven programming. 
 
+[hiredis-cluster](https://github.com/shinberg/cpp-hiredis-cluster)
+
 [ldconfig](http://1.guotie.sinaapp.com/?p=222) ldconfig  creates  the  necessary links and cache to the most recent shared libraries found in the directories specified on the command line, in the file /etc/ld.so.conf, and in the trusted directories (/lib and /usr/lib).  The cache is used by the run-time linker, ld.so or ld-linux.so.  ldconfig checks the header and filenames of the libraries it encounters when determining which versions should have their links updated.
 
 [About Monitoring](http://blog.nosqlfan.com/html/4166.html)
